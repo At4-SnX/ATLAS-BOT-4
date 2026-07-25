@@ -22,10 +22,8 @@ client.once("ready", () => {
 
   client.user.setActivity("discord.gg/atlasrpfr", {
     type: ActivityType.Streaming,
-    url: "https://www.twitch.tv/atlasrp_officiel" // Obligatoire pour le point violet
+    url: "https://www.twitch.tv/atlasrp_officiel"
   });
-});
-
 
   if (!ATLAS_CHANNEL_ID) {
     console.warn(
