@@ -20,7 +20,7 @@ const { ActivityType } = require("discord.js");
 client.once("ready", () => {
   console.log(`[ATLAS AI] Connectée en tant que ${client.user.tag} ✅`);
 
-  client.user.setActivity("ATLAS RP – Live", {
+  client.user.setActivity("discord.gg/atlasrpfr", {
     type: ActivityType.Streaming,
     url: "https://www.twitch.tv/atlasrp_officiel" // Obligatoire pour le point violet
   });
