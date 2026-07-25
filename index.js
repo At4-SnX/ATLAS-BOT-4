@@ -17,7 +17,7 @@ const client = new Client({
 
 client.once("clientReady", () => {
   console.log(`[ATLAS AI] Connectée en tant que ${client.user.tag} ✅`);
-  client.user.setActivity("discord.gg/atlasrpfr", { type: 3 }); // 3 = Regarde
+  client.user.setActivity("discord.gg/atlasrpfr", { type: ActivityType.Streaming }); // 3 = Regarde
 
   if (!ATLAS_CHANNEL_ID) {
     console.warn(
